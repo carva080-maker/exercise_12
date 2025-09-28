@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="utf-8"/>
+    <title>Black Goose Bistro: Pizza-on-Demand </title>
+    <style type="text/css">
+        ol,
+        ul {
+            /* list-style-type: none; */
+        }
+    </style>
+    <style>
+        header{
+            background-image: url(pizza.jpg);
+            Background-size: cover;
+            background-position: center;
+            height: 300px;
+        }
+
+        body {
+            background-color: #75070c;
+            margin: 100px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ffedab;
+            font-family: Oswald;
+        }
+
+
+        h2 {
+            text-align: left;
+            color: #4f6815;
+        }
+
+        p {
+            color: #ffedab;
+            font-size: 20px;
+
+        }
+
+        .custom-fieldset {
+            background-color: #8c2902;
+            font-family: Oswald;
+            font-weight: normal;
+            color: #ffedab;
+        }
+    </style>
+</head>
+
+<body>
+<h1>Black Goose Bistro | Pizza-on-Demand <span> </span></h1>
+
+<p>
+    Our 12" wood-fired pizzas are available for delivery. Build your custom
+    pizza and we'll deliver it within an hour.
+</p>
+
+<form action="htt:www.blackgoosebistro.com/pizza.php" method="post"></form>
+
+<fieldset class="custom-fieldset">
+    <legend>Your Information</legend>
+    <ul>
+        <li><label for="form-name">Name:</label> <input type="text" name="customername" id="form-name"></li>
+        <li>Address:<label for="form-Address">Telephone Number:</label> <input type="Address" name="address"
+                                                                               id="form-Address"></li>
+        <li>Telephone Number:<label for="form-tele">Telephone Number:</label> <input type="tele" name="telephone"
+                                                                                     id="form-tele"></li>
+        <li>Email:<label for="form-email">Email:</label> <input type="email" name="email" id="form-email"></li>
+        <li>Delivery instructions:</li>
+        <br>
+        <textarea name="instructions" rows="4" cols="60" maxlength="400" id="form_story"
+                  placeholder="No more than 400 characters long"></textarea>
+    </ul>
+</fieldset>
+
+<h2>Design Your Dream Pizza:</h2>
+
+<fieldset>
+    <legend>Pizza specs</legend>
+    <fieldset class="custom-fieldset">
+        <p>Crust <em>(Choose one)</em>:</p>
+        <ul>
+            <li><label><input type="radio" name="crust" value="white"> classic white</label></li>
+            <li><label><input type="radio" name="crust" value="white"> Multigrain</label></li>
+            <li><label><input type="radio" name="crust" value="white"> Cheese-stuffed crust</label></li>
+            <li><label><input type="radio" name="crust" value="white"> Gluten-free</label></li>
+        </ul>
+    </fieldset>
+</fieldset>
+
+<fieldset class="custom-fieldset">
+    <legend><em>(Choose as many as you want)</em>:</legend>
+    <ul>
+        <li><label><input type="checkbox" name="toppings[]" value="redsauce" checked> Red sauce</label></li>
+        <li><label><input type="checkbox" name="toppings[]" value="<White sauce>" unchecked> White sauce</label></li>
+        <li><label><input type="checkbox" name="toppings[]" value="<Pepperoni>" unchecked> Pepperoni</label></li>
+        <li><label><input type="checkbox" name="toppings[]" value="<Mushroom>" unchecked> Mushroom</label></li>
+        <li><label><input type="checkbox" name="toppings[]" value="<Peppers>" unchecked> Peppers</label></li>
+        <li><label><input type="checkbox" name="toppings[]" value="<Anchovies>" unchecked> Anchovies</label></li>
+    </ul>
+</fieldset>
+
+<fieldset class="custom-fieldset">
+    <p>Number</p>
+    <p>How many pizzas:</p>
+    <select name="pizzasize">
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+        <option>6</option>
+    </select>
+    <p></p>
+</fieldset>
+
+<p><input type="submit" value="bring me a pizza! :)"></p>
+</body>
+</html>
